@@ -62,15 +62,12 @@ body {
     background-image: url(dougal.png);
 
 }
-.rightSide div.pits {
-    background-repeat: no-repeat;
-  animation: bgSwap 750ms steps(1, end) infinite; /* 2s per image */    background-size: 50%;
+.background.pits {
+    background-image: url(thepits.png);
+    background-size: 85%;
+    background-position: right top;
 }
 
-@keyframes bgSwap {
-  0%   { background-image: url(thepitsbg1.png); }
-  50%  { background-image: url(thepitsbg2.png); }
-}
 
 h1 {
     color: rgb(55, 55, 55);
@@ -118,12 +115,12 @@ footer {
     bottom: 0px;
     left: 0px;
     line-height: 26px;
-    background-color: rgb(250, 250, 250);
+    /* background-color: rgb(250, 250, 250); */
     width: 100%;
     text-align: center;
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 300;
-    padding: 0 20px;
+    padding: 15px;
     box-sizing: border-box;
 }
 footer span {
@@ -222,7 +219,14 @@ a {
 }
 
 
-@media (max-width: 750px) {
+@media (max-width: 800px) {
+    h1 {
+        text-align: center;
+    }
+    .iconCarousel {
+        width: 240px; 
+        margin: 0 auto;
+    }
     body {
         width: 350px;
         margin: 0 auto;
@@ -246,13 +250,15 @@ a {
     background-repeat: no-repeat;
     height: 250px;
     }
-    .iconCarousel {
-        float: none;
-    margin: 0 auto;
-    width: 200px;
-    margin-top: 10px;
-    }
     h2 {
         margin-top: 10px;
+    }
+    .background {
+                width: 90%;
+        left: 5%;
+        top: 460px;
+    }
+    .leftSide .border {
+        margin: 28px auto 10px;
     }
 }
