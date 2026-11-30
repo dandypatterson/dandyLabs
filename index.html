@@ -1,90 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-   <meta charset="UTF-8">
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-   <title>Dandy Labs</title>
-   
-   <!-- Styling -->
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="leftSide"> 
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Dandy Labs</title>
 
-        <h1><i>D</i>andy Labs</h1>
+        <!-- Styling -->
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="leftSide">
+            <h1>Dan<i>d</i>y Labs</h1>
 
-        <div class="iconCarousel">
-            <div class="face " onmouseover="swapCarousel('face')">Hi</div>
-            <div class="dougal active" onmouseover="swapCarousel('dougal')"></div>
-            <div class="pits" onmouseover="swapCarousel('pits')"></div>
+            <div class="iconCarousel">
+                <div class="dougal active" onclick="swapCarousel('dougal')">Dougal</div>
+
+                <div class="gap"></div>
+
+                <div class="pits" onclick="swapCarousel('pits')"></div>
+            </div>
+            <div class="break"></div>
+
+            <div class="carouselToggle dougal active">
+                <h3>Built in the industry, for the industry.</h3>
+                <h2>
+                    Built within an Australian plumbing company, Dougal led to the founding of DandyLabs, an independent Australian software company dedicated to its continued development.
+                    <div class="gap"></div>
+                    It continues to evolve through real-world use.
+                </h2>
+                <a href="https://dougal.app" target="_blank">https://Dougal.app</a>
+                <div class="border"></div>
+                <div class="blurb">Contact and legal available on product website.</div>
+            </div>
+
+            <div class="carouselToggle pits">
+                <h3>The Passion Project</h3>
+                <h2>
+                    Begun as an internal tool for experimenting with web transport protocols, geolocated proxies and other technologies to be used with Dougal.
+                    <div class="gap"></div>
+                    It grew into a much-loved passion project for the team, harking back to classic browser games and MMORPG arena battles.
+                </h2>
+                <a href="https://thepits.app" target="_blank">https://thepits.app</a>
+                <div class="border"></div>
+                <div class="blurb">Contact and legal available on product website.</div>
+            </div>
         </div>
-        <div class="break"></div>
+        
+          <div class="background carouselToggle dougal active"></div>
+          <div class="background carouselToggle pits"></div>
 
-
-
-        <div class="carouselToggle face ">
-            <h2>
-                I'm Andy a solo developer from Australia.<br>
-                I hope you enjoy my work.
-                <span>
-                    * Reffer to projects for contact and legal information.
-                    <br>
-                    * I am not currently taking freelance work.
-                </span>
-            </h2>
-        </div>
-
-        <div class="carouselToggle dougal active">
-            <h2>Dougal is a scheduler and job logger started as a side project whilst running a local plumbing company, it has now booked over 10,000 jobs.</h2>
-            <a href="https://dougal.app" target="_blank">https://Dougal.app</a> 
-        </div>
-
-
-        <div class="carouselToggle pits">
-            <h2>The Pits is a fun online pvp game. A throwback to older games that you chuck on a second monitor or sneak on at work with friends.</h2>
-            <a  href="https://thepits.app" target="_blank">https://thepits.app</a> 
-        </div>
-
-
-
-    </div>
-    <div class="rightSide">
-        <div class="carouselToggle face "></div>
-        <div class="carouselToggle dougal active"></div>
-        <div class="carouselToggle pits"></div>
-
-    </div>
-   
-   <footer>
-      <span>Copyright © 2020-2026 Dandy Labs Pty Ltd. All rights reserved.</span>
-      <span>ACN: 689012879</span>
-   </footer>
-</body>
-<script>
-  function swapCarousel(carousel) {
-    console.log(carousel)
-    document.querySelectorAll('.active').forEach(e => e.classList.remove('active'))
-    document.querySelectorAll('.' + carousel).forEach(e => e.classList.add('active'))
-    activeCarousel = carousel
-    carouselInterval = 10
-  }
-
-  let carouselInterval = 10
-  let activeCarousel = 'dougal'
-  let map = {
-    face: 'dougal',
-    dougal: 'pits',
-    pits: 'face'
-  }
-
-  function lowerInterval() {
-    if (carouselInterval <= 0) {
-      swapCarousel(map[activeCarousel])
-    } else {
-      carouselInterval--
-    }
-  }
-
-  setInterval(lowerInterval, 1000) 
-</script>
+        <footer>
+            <span>Copyright © 2020-2026 Dandy Labs Pty Ltd. All rights reserved.</span>
+            <span>ACN: 689012879</span>
+        </footer>
+    </body>
+    <script>
+        function swapCarousel(carousel) {
+            document.querySelectorAll('.active').forEach(e => e.classList.remove('active'))
+            document.querySelectorAll('.' + carousel).forEach(e => e.classList.add('active'))
+        }
+    </script>
 </html>

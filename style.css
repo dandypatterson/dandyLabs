@@ -4,38 +4,61 @@ html {
     margin: 0px;
     background-color: #fff;
 }
-
+html {
+    /* background-image: url(template.png);
+        background-image: url(template.png);
+    background-repeat: no-repeat;
+    background-position: 94px 0px;
+    background-size: 950px; */
+}
 body {
     margin: 0 auto;
     box-sizing: border-box;
-    padding-top: 10vh;
-    width: 700px;
+    padding-top: 70px;
+    width: 780px;
     color: rgb(122 122 122);
     font-family: system-ui;
-    height: 100%;
     padding-bottom: 50px;
     position: relative;
+    height: 100vh;
 }
-.leftSide,
-.rightSide { 
+.leftSide { 
     float: left;
-    width: 350px;
-    height: 350px;
+    width: 355px;
 }
 .leftSide {
-    padding-right: 30px;
     box-sizing: border-box;
-    text-align: right;
-}
-.rightSide div {
+    text-align: left;
+    z-index: 2;
     position: relative;
+}
+.leftSide .border {
+       width: 75px;
+    height: 1px;
+    background: #d2d3d4;
+    margin-top: 28px;
+    margin-bottom: 10px;
+}
+.leftSide .blurb {
     width: 100%;
-    height: 100%;
-    background-position: center;
+    font-size: 13px;
+    font-style: italic;
+    padding-left: 4px;
+    opacity: .8;
+}
+.background {
+    z-index: 1;
+    position: absolute;
+    width: 490px;
+    height: 500px;
+    background-position: 0px 0px;
     background-size: 100%;
+    background-repeat: no-repeat;
+    right: 0px;
+    top: 90px;
 }
 
-.rightSide div.dougal {
+.background.dougal {
     background-image: url(dougal.png);
 
 }
@@ -48,40 +71,48 @@ body {
   0%   { background-image: url(thepitsbg1.png); }
   50%  { background-image: url(thepitsbg2.png); }
 }
-.rightSide div.face {
-    
-    background-image: url(face.png);
-    border-radius: 30px;
-    margin: 25px auto;
-    width: 300px;
-    background-repeat: no-repeat;
-    height: 300px;
-}
 
 h1 {
     color: rgb(55, 55, 55);
     font-weight: 900;
     width: 100%;
-    font-size: 50px;
+    font-size: 61px;
     margin: 0;
     text-transform: uppercase;
     position: relative;
-    letter-spacing: -7px;
-    padding-top: 50px;
+    letter-spacing: -10px;
+    /* padding-top: 50px; */
+    text-align: left;
+    margin-left: 0px;
 }
 h1 i {
     color: #09c;
     font-style: normal;
 }
+
+h3 {
+    color: #2e2f2e;
+    
+    font-size: 34px;
+    font-weight: 800;
+    margin: 0;
+    padding-top: 13px;
+    line-height: 36px;
+}
 h2 {
-    display: block;
+display: block;
     width: 100%;
     font-size: 16px;
     font-weight: 200;
-    margin: 12px 0 0;
+    margin: 18px 0 0;
+    line-height: 20px;
+    color: #555;
+    font-weight: 400;
 }
-
-
+h2 div.gap {
+    height: 14px;
+    width: 100%;
+}
 footer {
     position: fixed;
     bottom: 0px;
@@ -104,22 +135,23 @@ footer a {
     font-weight: 500;
 }
 .iconCarousel {
-    position: relative;
+        position: relative;
     line-height: 28px;
     display: block;
-    float: right;
+    /* float: right; */
     height: 50px;
     margin-right: -8px;
     margin-top: 10px;
+    width: 270px;
+    margin: 18px 0px 8px;
 }
 .iconCarousel div {
-    background-size: auto 80%;
+    background-size: 65px;
     background-repeat: no-repeat;
     background-position: center;
     height: 100%;
-    width: 75px;
+    width: 65px;
     float: left;
-    border-left: 2px solid #fff;
     box-sizing: border-box;
     filter: grayscale();
     cursor: pointer;
@@ -129,16 +161,15 @@ footer a {
     background-image: url(title.png);
 }
 .iconCarousel div.dougal {
-    background-image: url(dougalFace.png);
-}
-.iconCarousel div.face {
-    display: block;
-    line-height: 40px;
+        background-image: url(dougalFace.png);
+    padding-left: 50px;
+    font-size: 22px;
     font-weight: 900;
-    font-size: 30px;
     line-height: 45px;
-    text-align: center;
-    width: 50px;
+    width: 150px;
+    text-align: left;
+    background-size: 40px;
+    background-position: 5px 5px;
 }
 h2 span {
     display: block;
@@ -148,9 +179,17 @@ h2 span {
     font-size: 14px;
     font-weight: 100;
 }
+.iconCarousel div.gap {
+    width: 1px;
+    background: #d2d3d4;
+    margin-right: 20px;
+    height: 26px;
+    opacity: 1;
+    margin-top: 11px;
+}
 .iconCarousel div.active {
     filter: none;
-    color: #000;
+    color: #525252;
 }
 .iconCarousel div:first-of-type {
     border: none;
@@ -167,12 +206,13 @@ h2 span {
 
 a {
     text-transform: lowercase;
-    color: #08c;
-    margin-top: 10px;
+    color: #09c;
+    margin-top: 13px;
     display: block;
     text-decoration: none;
+    font-size: 19px;
+    font-weight: 700;
 }
-
 
 .carouselToggle {
     display: none;
